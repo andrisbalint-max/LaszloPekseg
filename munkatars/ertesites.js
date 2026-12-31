@@ -2,7 +2,7 @@
 const ertesites = (() => {
   const $ = id => document.getElementById(id), van = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
   const ios = /iPhone|iPad/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  const fv = t => belepve.hiv('/functions/v1/ertesites', { metodus: 'POST', test: t });
+  const fv = t => belepve.hiv('/functions/v1/smooth-processor', { metodus: 'POST', test: t });
   const ment = f => { const { endpoint, keys } = f.toJSON(); return belepve.hiv('/rest/v1/rpc/ertesites_be', { metodus: 'POST', test: { p_vegpont: endpoint, p_p256dh: keys.p256dh, p_auth: keys.auth } }); };
   const jelen = async () => van ? (await navigator.serviceWorker.getRegistration())?.pushManager.getSubscription() : null;
   const allas = (s, g = []) => { $('ert').hidden = false; $('e-szoveg').textContent = s; for (const x of ['e-be', 'e-proba', 'e-ki']) $(x).hidden = !g.includes(x); };

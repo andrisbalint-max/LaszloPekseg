@@ -1,5 +1,5 @@
 // Csak a felület fájljait tartja meg internet nélkülre. Rendelést és vendégadatot soha nem ment el.
-const TAR = 'laszlo-admin-4';
+const TAR = 'laszlo-admin-5';
 const HEJ = ['./', 'index.html', 'admin.css', 'admin.js', 'belepes.js', 'kapcsolat.js', 'ertesites.js', 'data/termekek.json', 'rendeles-adat.js', 'alkalmazas.webmanifest', 'fonts/gabarito.woff2', 'fonts/onest.woff2', 'ikon/ikon-192.png', 'logo/fekvo-sotet.svg', 'malom.js', 'img/hatter.webp'];
 const CIMEK = HEJ.map(f => new URL(f, self.registration.scope).href);
 self.addEventListener('install', e => e.waitUntil(caches.open(TAR).then(c => c.addAll(HEJ)).then(() => self.skipWaiting())));
