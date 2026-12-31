@@ -23,7 +23,7 @@ button{width:100%;margin-top:16px;border:0;border-radius:99px;min-height:56px;ba
 (() => {
   const $ = i => document.getElementById(i), T = 'laszlo-kapu', s = crypto.subtle;
   const tar = f => { try { return f(); } catch { return null; } };
-  let adat; const tolt = () => adat ||= fetch('csomag.bin?v=db8f44ed73').then(r => { if (!r.ok) throw Error('halozat'); return r.arrayBuffer(); }).then(b => new Uint8Array(b)).catch(() => { adat = null; throw Error('halozat'); });
+  let adat; const tolt = () => adat ||= fetch('csomag.bin?v=a4781e3ca5').then(r => { if (!r.ok) throw Error('halozat'); return r.arrayBuffer(); }).then(b => new Uint8Array(b)).catch(() => { adat = null; throw Error('halozat'); });
   const nyit = async kulcs => {
     const b = await tolt(), k = await s.importKey('raw', kulcs, 'AES-GCM', false, ['decrypt']);
     return new Uint8Array(await s.decrypt({ name: 'AES-GCM', iv: b.subarray(16, 28) }, k, b.subarray(28)));
