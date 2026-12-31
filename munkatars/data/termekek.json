@@ -1,0 +1,658 @@
+{
+ "kategoriak": [
+  {
+   "id": "kenyer",
+   "nev": "Kenyerek és cipók"
+  },
+  {
+   "id": "kalacs",
+   "nev": "Kalácsok"
+  },
+  {
+   "id": "kifli",
+   "nev": "Kiflik, zsemlék, ciabatták"
+  },
+  {
+   "id": "edes",
+   "nev": "Édes péksütemények"
+  },
+  {
+   "id": "sos",
+   "nev": "Sós péksütemények"
+  },
+  {
+   "id": "szendvics",
+   "nev": "Szendvicsek és saláta"
+  },
+  {
+   "id": "sutemeny",
+   "nev": "Sütemények"
+  }
+ ],
+ "termekek": [
+  {
+   "kategoria": "kenyer",
+   "sorrend": 1,
+   "nev": "Vadkovászos kenyér",
+   "ar_ft": 1690,
+   "kiszereles": "0,6 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 2,
+   "nev": "Pilisi pityókás kenyér",
+   "ar_ft": 1690,
+   "kiszereles": "0,75 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 3,
+   "nev": "Pur-pur cipó",
+   "ar_ft": 990,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 4,
+   "nev": "Orosz rozskenyér",
+   "ar_ft": 990,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 5,
+   "nev": "Répás pur-pur kenyér",
+   "ar_ft": 950,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 6,
+   "nev": "Solymár gyöngye",
+   "ar_ft": 760,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 7,
+   "nev": "Vándor kenyér",
+   "ar_ft": 690,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 8,
+   "nev": "Bécsi rozscipó",
+   "ar_ft": 680,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 9,
+   "nev": "Krumplis cipó",
+   "ar_ft": 600,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 10,
+   "nev": "László cipó",
+   "ar_ft": 590,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 11,
+   "nev": "Puhacipó",
+   "ar_ft": 590,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kenyer",
+   "sorrend": 12,
+   "nev": "Rusztikus ciabatta",
+   "ar_ft": 590,
+   "kiszereles": "0,3 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kalacs",
+   "sorrend": 1,
+   "nev": "Kakaós kalács",
+   "ar_ft": 890,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kalacs",
+   "sorrend": 2,
+   "nev": "Kávéházi kalács",
+   "ar_ft": 860,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kalacs",
+   "sorrend": 3,
+   "nev": "Kávéházi kalács",
+   "ar_ft": 520,
+   "kiszereles": "0,25 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kalacs",
+   "sorrend": 4,
+   "nev": "Foszlós kalács",
+   "ar_ft": 860,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kalacs",
+   "sorrend": 5,
+   "nev": "Foszlós kalács",
+   "ar_ft": 520,
+   "kiszereles": "0,25 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kalacs",
+   "sorrend": 6,
+   "nev": "Barches",
+   "ar_ft": 820,
+   "kiszereles": "0,5 kg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "kalacs",
+   "sorrend": 7,
+   "nev": "Fonottka",
+   "ar_ft": 300,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 1,
+   "nev": "Kiskifli",
+   "ar_ft": 95,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 2,
+   "nev": "Dupla vajas kifli",
+   "ar_ft": 250,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 3,
+   "nev": "Sajtos dupla vajas kifli",
+   "ar_ft": 300,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 4,
+   "nev": "Teljes kiőrlésű kifli",
+   "ar_ft": 250,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 5,
+   "nev": "Kornspitz kifli",
+   "ar_ft": 250,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 6,
+   "nev": "Pur-pur zsemle",
+   "ar_ft": 250,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 7,
+   "nev": "Ciabatta",
+   "ar_ft": 350,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "kifli",
+   "sorrend": 8,
+   "nev": "Rozsos ciabatta",
+   "ar_ft": 400,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 1,
+   "nev": "Pisztáciás croissant",
+   "ar_ft": 1090,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 2,
+   "nev": "Vaníliás croissant",
+   "ar_ft": 550,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 3,
+   "nev": "Mogyorós croissant",
+   "ar_ft": 550,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 4,
+   "nev": "Duplacsokis csiga",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 5,
+   "nev": "Fahéjas csiga",
+   "ar_ft": 520,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 6,
+   "nev": "Kakaós csiga",
+   "ar_ft": 490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 7,
+   "nev": "Diós búrkifli",
+   "ar_ft": 550,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 8,
+   "nev": "Mákos búrkifli",
+   "ar_ft": 550,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 9,
+   "nev": "Túróstáska",
+   "ar_ft": 520,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 10,
+   "nev": "Ízeslevél",
+   "ar_ft": 490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "edes",
+   "sorrend": 11,
+   "nev": "Fánk",
+   "ar_ft": 350,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 1,
+   "nev": "Sajtos croissant",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 2,
+   "nev": "Sajtos roló",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 3,
+   "nev": "Pizzás csiga",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 4,
+   "nev": "Virslis tekercs",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 5,
+   "nev": "Baconos tekercs",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 6,
+   "nev": "Jalapeños tekercs",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 7,
+   "nev": "Sörkorcsolya",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 8,
+   "nev": "Sajtos perec",
+   "ar_ft": 550,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 9,
+   "nev": "Sós perec",
+   "ar_ft": 550,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 10,
+   "nev": "Sajtos kicsi perec",
+   "ar_ft": 470,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 11,
+   "nev": "Sajtos pogácsa",
+   "ar_ft": 490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 12,
+   "nev": "Tepertős pogácsa",
+   "ar_ft": 490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 13,
+   "nev": "Burek",
+   "ar_ft": 470,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 14,
+   "nev": "Bundás kenyér",
+   "ar_ft": 350,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 15,
+   "nev": "Apró pogácsa",
+   "ar_ft": 670,
+   "kiszereles": "10 dkg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "sos",
+   "sorrend": 16,
+   "nev": "Sajtos ropi",
+   "ar_ft": 670,
+   "kiszereles": "10 dkg",
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 1,
+   "nev": "Mustáros grillkarajos szendvics",
+   "ar_ft": 1550,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 2,
+   "nev": "Rántott húsos szendvics",
+   "ar_ft": 1490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 3,
+   "nev": "Rántott májas szendvics",
+   "ar_ft": 1490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 4,
+   "nev": "Rántott sajtos szendvics",
+   "ar_ft": 1490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 5,
+   "nev": "Tarjás-tojásos szendvics",
+   "ar_ft": 1350,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 6,
+   "nev": "Mozzarellás szendvics",
+   "ar_ft": 1350,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 7,
+   "nev": "Retro szendvics",
+   "ar_ft": 1350,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 8,
+   "nev": "Szalámis szendvics",
+   "ar_ft": 1190,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 9,
+   "nev": "Sonkás szendvics",
+   "ar_ft": 1090,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 10,
+   "nev": "Rántottás szendvics",
+   "ar_ft": 1090,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 11,
+   "nev": "Párizsis szendvics",
+   "ar_ft": 990,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "szendvics",
+   "sorrend": 12,
+   "nev": "Saláta",
+   "ar_ft": 1790,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 1,
+   "nev": "Poharas desszert",
+   "ar_ft": 1390,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 2,
+   "nev": "Mignon",
+   "ar_ft": 790,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 3,
+   "nev": "Rízskoch",
+   "ar_ft": 720,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 4,
+   "nev": "Brownie",
+   "ar_ft": 720,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 5,
+   "nev": "Rétes",
+   "ar_ft": 690,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 6,
+   "nev": "Pite",
+   "ar_ft": 650,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 7,
+   "nev": "Puncsszelet",
+   "ar_ft": 650,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 8,
+   "nev": "Kókusztekercs",
+   "ar_ft": 640,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 9,
+   "nev": "Isler",
+   "ar_ft": 600,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 10,
+   "nev": "Piskótatekercs",
+   "ar_ft": 590,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 11,
+   "nev": "Kókuszgolyó",
+   "ar_ft": 490,
+   "kiszereles": null,
+   "aktiv": true
+  },
+  {
+   "kategoria": "sutemeny",
+   "sorrend": 12,
+   "nev": "Linzer",
+   "ar_ft": 450,
+   "kiszereles": null,
+   "aktiv": true
+  }
+ ]
+}
