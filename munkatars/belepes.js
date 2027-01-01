@@ -25,10 +25,17 @@
   }
 
   // Telepítés: csak saját címen, önálló oldalként működik, beágyazott előnézetben nem
-  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) $('telepit').hidden = true;
-  let kero; const g = $('t-gomb');
-  addEventListener('beforeinstallprompt', e => { e.preventDefault(); kero = e; g.hidden = false; });
-  g.addEventListener('click', async () => { if (!kero) return; kero.prompt(); await kero.userChoice; kero = null; g.hidden = true; });
-  addEventListener('appinstalled', () => { $('telepit').hidden = true; });
+  // Telefonon a belépés után is látszik, ha nem a telepített app, hanem a böngésző nyitotta meg
+  const onallo = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  $('telepit').hidden = onallo;
+  $('sajat').hidden = onallo || self !== top || !matchMedia('(pointer: coarse)').matches;
+  $('s-lepes').textContent = apple
+    ? 'Töröld a régi ikont, majd Safariban nyomd meg a Megosztás gombot, és válaszd a „Főképernyőhöz adás” pontot. Ha van webapp kapcsoló, maradjon bekapcsolva. Ezután az új ikonról nyisd meg.'
+    : 'Töröld a régi ikont, majd a Chrome menüjében válaszd a „Telepítés” vagy a „Hozzáadás a kezdőképernyőhöz” pontot. Ezután az új ikonról nyisd meg.';
+  let kero; const gombok = [$('t-gomb'), $('s-gomb')];
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); kero = e; gombok.forEach(g => { g.hidden = false; }); $('s-lepes').textContent = 'Töröld a régi ikont, nyomd meg a Telepítés gombot, majd az új ikonról nyisd meg.'; });
+  gombok.forEach(g => g.addEventListener('click', async () => { if (!kero) return; kero.prompt(); await kero.userChoice; kero = null; gombok.forEach(x => { x.hidden = true; }); }));
+  addEventListener('appinstalled', () => { $('telepit').hidden = true; $('sajat').hidden = true; });
   if (self === top && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
