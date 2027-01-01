@@ -4,8 +4,8 @@ const beallitas = {
   napokElore: 14,      // ennyi naptári napra előre lehet rendelni. Egyeztetendő.
   idokapuPerc: 120,
   maxDarab: 50,
-  // nyitvatartás percben, 0 = vasárnap … 6 = szombat
-  nyitva: { 1: [360, 1080], 2: [360, 1080], 3: [360, 1080], 4: [360, 1080], 5: [360, 1080], 6: [390, 720] },
+  // nyitvatartás percben, 0 = vasárnap … 6 = szombat; hétvégén zárva
+  nyitva: { 1: [360, 1020], 2: [360, 1020], 3: [360, 1020], 4: [360, 1020], 5: [360, 1020] },
   // ezeken a napokon nincs átvétel (2027 munkaszüneti napjai). Egyeztetendő.
   zarva: ['2027-01-01', '2027-03-15', '2027-03-26', '2027-03-29', '2027-05-01', '2027-05-17', '2027-08-20', '2027-10-23', '2027-11-01', '2027-12-25', '2027-12-26'],
 };
@@ -32,7 +32,7 @@ function atveteliNapok({ ma, ora } = nap.most()) {
   }
   return ki;
 }
-// 2 órás időkapuk a nyitvatartáson belül; szombaton az utolsó rövidebb, mert délben zárunk
+// 2 órás időkapuk a nyitvatartáson belül; az utolsó rövidebb, mert 17:00-kor zárunk
 function idokapuk(iso) {
   const ny = beallitas.nyitva[nap.het(iso)], ki = [];
   if (ny) for (let p = ny[0]; p < ny[1]; p += beallitas.idokapuPerc) ki.push(`${idopont(p)}–${idopont(Math.min(p + beallitas.idokapuPerc, ny[1]))}`);
